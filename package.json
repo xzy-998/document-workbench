@@ -7,7 +7,16 @@
     "build": "vue-cli-service build"
   },
   "dependencies": {
+    "angular-expressions": "^1.1.8",
     "core-js": "^3.6.5",
+    "docxtemplater": "^3.36.1",
+    "docxtemplater-image-module-free": "^1.1.1",
+    "element-ui": "^2.15.13",
+    "file-saver": "^2.0.5",
+    "image-size": "^1.0.2",
+    "jszip": "^3.10.1",
+    "jszip-utils": "^0.1.0",
+    "pizzip": "^3.1.4",
     "vue": "^2.6.11",
     "vue-router": "^3.2.0",
     "vuex": "^3.4.0"
