@@ -1,6 +1,6 @@
 # 1 docx_js_ 文件代码文件使用说明
 
-![效果图](D:\实验项目\export_docx_vue\效果图.png)
+![效果图](./%E6%95%88%E6%9E%9C%E5%9B%BE.png)
 
 ## 1 node_server -- 导出DOCX文件后端服务
 
@@ -47,7 +47,7 @@ vue.config.js      打包配置文件 -- 包含接口代理 -- 如需要在此�
 
 # 2 docxtemplater 文件代码文件使用说明
 
-##1 导出 word 模板 需额外安装的 NPM 包
+## 1 导出 word 模板 需额外安装的 NPM 包
 
 ```
 // 安装 docxtemplater --- 需 node 版本 >= 14
@@ -79,9 +79,9 @@ npm install image-size --save
 npm install docxtemplater-image-module-free
 ```
 
-##2 替换字符示例 (不要用驼峰命名,字符替换会不生效)
+## 2 替换字符示例 (不要用驼峰命名,字符替换会不生效)
 
-###2.1 单字符模板字符替换
+### 2.1 单字符模板字符替换
 
 ```
 name: "", // 示例
@@ -89,7 +89,7 @@ name: "", // 示例
 {name}
 ```
 
-###2.2文本框
+### 2.2文本框
 
 ```
 textarea:"", // 示例
@@ -101,7 +101,7 @@ textarea:"", // 示例
 {/textarea}
 ```
 
-###2.3 数组-对象
+### 2.3 数组-对象
 
 ```
 [{ name: "测试", thing: "上班" },] // 示例
@@ -113,7 +113,7 @@ textarea:"", // 示例
 {/thinglist}
 ```
 
-###2.4 图片
+### 2.4 图片
 
 ```
 imglist: [
@@ -128,7 +128,7 @@ imglist: [
 {/imglist}
 ```
 
-##3 注意
+## 3 注意
 
 图片宽高被特殊处理过（为了适应A4纸大小），如不希望处理 ，只需把 `home.vue` 里的`92`行处理文本，`getBase64Sync`转换base64格式方法，`exportWord` 导出方法提取处理即可，注意图片宽高接收的是一个二维数组，如果想改，移步`@/utils/exportFile.js`文件`108-118`行，注意`114`行代码（主要改这个）即可。
 

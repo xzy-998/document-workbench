@@ -1,6 +1,6 @@
-##1 docx_vue -- 导出DOCX文件前端服务
+# 1 docx_vue -- 导出DOCX文件前端服务
 
-![效果图](D:\实验项目\export_docx_vue\效果图.png)
+![效果图](../../%E6%95%88%E6%9E%9C%E5%9B%BE.png)
 
 ### 1.1 下载所需包
 
