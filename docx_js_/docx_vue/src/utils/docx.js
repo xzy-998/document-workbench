@@ -23,6 +23,9 @@ import {
 } from "docx";
 
 
+
+
+
 export class docxConfig {
   create ({ head, bottom, mainTitle, subtitle, tableCell }) {
     const timePeriod = tableCell.timePeriod
@@ -76,20 +79,20 @@ export class docxConfig {
           // 设置内容区域
           children: [
             // 测试模板
-            this.createTableTemplateFoundation()
+            // this.createTableTemplateFoundation()
 
-            // // 主标题
-            // this.createText({ text: mainTitle.title, font: { size: 32 }, alignment: AlignmentType.CENTER }),
-            // // 副标题
-            // this.createText({ text: subtitle.title, font: { size: 21 }, spacing: { before: 150, after: 150 }, alignment: AlignmentType.CENTER }),
-            // // 创建第一行表格
-            // this.createTable([1800, 1800, 1800, 1800, 1800], { top: 100, bottom: 100 }, { text: timePeriod }),
-            // // 创建内容表格
-            // this.createTableFor([1800, 1800, 1800, 1800, 1800], { top: 100, bottom: 100 }, { text: dateTimeWork }),
-            // // 创建内容表格
-            // this.createTableFor([1800, 7200], { top: 100, bottom: 100 }, { text: dateTimeWeekend }),
-            // // 创建内容表格 -- 图片
-            // this.createImg({ text: dateImg, spacing: { before: 150 }, alignment: AlignmentType.CENTER })
+            // 主标题
+            this.createText({ text: mainTitle.title, font: { size: 32 }, alignment: AlignmentType.CENTER }),
+            // 副标题
+            this.createText({ text: subtitle.title, font: { size: 21 }, spacing: { before: 150, after: 150 }, alignment: AlignmentType.CENTER }),
+            // 创建第一行表格
+            this.createTable([1800, 1800, 1800, 1800, 1800], { top: 100, bottom: 100 }, { text: timePeriod }),
+            // 创建内容表格
+            this.createTableFor([1800, 1800, 1800, 1800, 1800], { top: 100, bottom: 100 }, { text: dateTimeWork }),
+            // 创建内容表格
+            this.createTableFor([1800, 7200], { top: 100, bottom: 100 }, { text: dateTimeWeekend }),
+            // 创建内容表格 -- 图片
+            this.createImg({ text: dateImg, spacing: { before: 150 }, alignment: AlignmentType.CENTER })
           ],
         },
       ],
