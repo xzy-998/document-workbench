@@ -32,6 +32,11 @@ export class docxConfig {
     const dateTimeWork = tableCell.dateTimeWork
     const dateTimeWeekend = tableCell.dateTimeWeekend
     const dateImg = tableCell.dateImg
+    // 合并单元格测试数据项
+    const createTableMergeData = [
+      { label: "单元格 1", value: ['单元格 1-3', '单元格 1-4', '单元格 1-5', '单元格 1-6'] },
+      { label: "单元格 2", value: ['单元格 2-3', '单元格 2-4', '单元格 2-5', '单元格 2-6'] },
+    ]
     const doc = new Document({
       sections: [
         {
@@ -79,7 +84,11 @@ export class docxConfig {
           // 设置内容区域
           children: [
             // 测试模板
-            // this.createTableTemplateFoundation()
+            // this.createTableTemplateFoundation(),
+            // 合并单元格测试
+            // ...this.createTableMerge({ text: createTableMergeData }),
+
+            // --------------- 分割线 -----------------
 
             // 主标题
             this.createText({ text: mainTitle.title, font: { size: 32 }, alignment: AlignmentType.CENTER }),
@@ -179,6 +188,8 @@ export class docxConfig {
               },
 
               verticalAlign: TableCellVerticalAlign || VerticalAlign.CENTER, // 设置字在单元格对齐方式 垂直居中
+              rowSpan: 3, // 设置跨 2 行 -- 注意：此处用的是跨来描述 -- 代表这个单元格会占据3行 -- 前提是存在3个new TableRow
+              columnSpan: 2, // 设置跨 2 列
               children: [
                 new Paragraph({ // 创建段落
                   children: [
@@ -267,6 +278,75 @@ export class docxConfig {
     });
   }
 
+  // 合并单元格测试
+  createTableMerge ({ text }) {
+    // 创建表格项
+    return new Table({ // 固定信息示例
+      columnWidths: [1800, 1800, 1800, 1800, 1800], // 每个单元格宽度
+      layout: TableLayoutType.FIXED,
+      rows: [ 
+        new TableRow({
+          children: [
+            new TableCell({
+              children: [this.createText({ text: "单元格 1" })],
+              rowSpan: 3, // 设置跨 2 行 -- 注意：此处用的是跨来描述 -- 代表这个单元格会占据3行 -- 前提是存在3个new TableRow
+              columnSpan: 2 // 设置跨 2 列
+            }),
+          ]
+        }),
+        new TableRow({
+          children: [
+            new TableCell({
+              children: [this.createText({ text: "单元格 3" })]
+            }),
+            new TableCell({
+              children: [this.createText({ text: "单元格 4" })]
+            })
+          ]
+        }),
+        new TableRow({
+          children: [
+            new TableCell({
+              children: [this.createText({ text: "单元格 5" })]
+            }),
+            new TableCell({
+              children: [this.createText({ text: "单元格 6" })]
+            })
+          ]
+        })
+      ]
+    });
+
+    // ---------  分割线  --------------
+
+    // return text.map(x => { // 循环信息示例
+    //   return new Table({ 
+    //     columnWidths: [1800, 1800, 1800, 1800, 1800], // 每个单元格宽度
+    //     layout: TableLayoutType.FIXED,
+    //     rows: [
+    //       new TableRow({
+    //         children: [
+    //           new TableCell({
+    //             children: [this.createText({ text: x.label })],
+    //             rowSpan: x.value.length + 1, // 设置跨 子项长度加自身这行  -- 注意：此处用的是跨来描述 -- 代表这个单元格会占据3行 -- 前提是存在3个new TableRow
+    //             // columnSpan: 2 // 设置跨 2 列
+    //           }),
+    //         ]
+    //       }),
+    //     ].concat( // 拼接两个数组为一个
+    //       x.value.map(v => {
+    //         return new TableRow({
+    //           children: [
+    //             new TableCell({
+    //               children: [this.createText({ text: v })]
+    //             }),
+    //           ]
+    //         })
+    //       }),
+    //     )
+    //   });
+    // })
+  }
 
   // 公共创建段落区域
   createText ({ text, font, spacing, alignment, indent, pageBreakBefore }) {
