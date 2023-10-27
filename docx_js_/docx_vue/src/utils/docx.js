@@ -14,6 +14,10 @@ import {
   Table,
   TableLayoutType,
   VerticalAlign,
+  InternalHyperlink,
+  Bookmark,
+  ExternalHyperlink,
+  PageReference,
   HorizontalPositionRelativeFrom,
   HorizontalPositionAlign,
   VerticalPositionRelativeFrom,
@@ -85,8 +89,13 @@ export class docxConfig {
           children: [
             // 测试模板
             // this.createTableTemplateFoundation(),
+
             // 合并单元格测试
             // ...this.createTableMerge({ text: createTableMergeData }),
+            
+            // 超链接测试
+            // ...this.createTableLink(), // 锚点链接/超链接
+            // this.createTableLinkUrl(), // 锚点指向地区
 
             // --------------- 分割线 -----------------
 
@@ -134,8 +143,7 @@ export class docxConfig {
       },
       rows: [ // 设置表格行数和行对象
         new TableRow({ // 创建表格行
-          // 设置是否禁止表格行跨页分割
-          cantSplit: TableRowCantSplit || true, // true（禁止分割）或false（允许分割）
+          cantSplit: TableRowCantSplit || true, // 设置是否禁止表格行跨页分割 true（禁止分割）或false（允许分割）
           tableHeader: TableRowTableHeader || false, // 设置是否将表格行视为表格的标题行，默认值为false。如果设置为true，则表格行将被视为表格的标题行，表格标题行通常具有不同的样式。
           children: [
             // 创建表格列
@@ -284,7 +292,7 @@ export class docxConfig {
     return new Table({ // 固定信息示例
       columnWidths: [1800, 1800, 1800, 1800, 1800], // 每个单元格宽度
       layout: TableLayoutType.FIXED,
-      rows: [ 
+      rows: [
         new TableRow({
           children: [
             new TableCell({
@@ -346,6 +354,71 @@ export class docxConfig {
     //     )
     //   });
     // })
+  }
+
+  // 超链接测试
+  createTableLink () {
+    return [
+      new Paragraph({ // 内部锚点链接
+        children: [
+          new InternalHyperlink({
+            children: [
+              new TextRun({
+                text: "内部锚点链接",
+                style: "Hyperlink", // 声明类型
+              }),
+            ],
+            anchor: "linkUrl", // 指向目标锚点的标识符
+          })
+        ],
+      }),
+      new Paragraph({ // 外部超链接
+        children: [
+          new ExternalHyperlink({
+            children: [
+              new TextRun({
+                text: "项目地址-超链接",
+                style: "Hyperlink", // 声明类型
+              }),
+            ],
+            link: "https://gitee.com/kuxiao-smile/export_docx_vue", // 超链接地址
+          }),
+        ],
+      })
+
+    ]
+  }
+
+  // 锚点指定区域
+  createTableLinkUrl () {
+    // 创建表格项
+    return new Table({ // 固定信息示例
+      columnWidths: [1800, 1800, 1800, 1800, 1800], // 每个单元格宽度
+      layout: TableLayoutType.FIXED,
+      rows: [
+        new TableRow({
+          children: [
+            new TableCell({
+              children: [
+                new Paragraph({ // 创建段落
+                  pageBreakBefore: true, // 插入一个新页
+                  children: [
+                    new Bookmark({ // 创建书签
+                      id: "linkUrl", // 声明标识符
+                      children: [
+                        new TextRun({ // 创建文本对象
+                          text: "锚点链接目标文本"
+                        })
+                      ],
+                    }),
+                  ],
+                }),
+              ]
+            })
+          ]
+        }),
+      ]
+    });
   }
 
   // 公共创建段落区域

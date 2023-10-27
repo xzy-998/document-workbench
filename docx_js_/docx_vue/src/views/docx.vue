@@ -1,6 +1,7 @@
 <template>
   <div class="">
     <el-button type="primary" @click="downloadDocx">下载DOCX</el-button>
+    <el-button type="primary" @click="downloadDocxOffice">下载DOCX - 错误</el-button>
   </div>
 </template>
 
@@ -9,6 +10,7 @@ import { docxConfig } from "@/utils/docx";
 import { upload } from "@/api/docx";
 import { Packer } from "docx";
 import { downloadFile } from "@/utils/index";
+import { MicrosoftConfig } from '@/utils/MicrosoftDocx'
 export default {
   name: "docx",
 
@@ -84,6 +86,20 @@ export default {
     downloadDocx() {
       // 创建实例
       const docx = new docxConfig();
+      // 调用生成docx方法，并将希望生成值传递进去
+      const doc = docx.create(this.docxList);
+      // 导出为 Blob
+      Packer.toBlob(doc).then(async (blob) => {
+        const formData = new FormData();
+        formData.append("file", blob);
+        const data = await upload(formData);
+        downloadFile(data, "模板");
+      });
+    },
+    // Microsoft - 导出docx
+    downloadDocxOffice() {
+      // 创建实例
+      const docx = new MicrosoftConfig();
       // 调用生成docx方法，并将希望生成值传递进去
       const doc = docx.create(this.docxList);
       // 导出为 Blob
