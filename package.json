@@ -1,6 +1,0 @@
-{
-  "dependencies": {
-    "element-ui": "^2.15.14",
-    "xlsx": "^0.18.5"
-  }
-}
