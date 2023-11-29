@@ -9,7 +9,7 @@ npm i
 ```
 
 ### 1.2 启动命令
-
+需先启动 平级目录下的 `node_server` node服务
 ```
 npm run serve
 ```
