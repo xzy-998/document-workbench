@@ -71,7 +71,7 @@ export class MicrosoftConfig {
                 size: 9000, // 单元格宽度
                 type: WidthType.DXA // 单元格宽度单位
               },
-              verticalAlign: VerticalAlign.CENTER, // 设置字在单元格对齐方式 垂直居中
+              verticalAlign: 'center', // 设置字在单元格对齐方式 垂直居中
               margins: { top: 100, bottom: 100 }, // 设置边距 -- 用来撑开单元格
               children: [
                 new Paragraph({ // 创建段落
@@ -90,7 +90,7 @@ export class MicrosoftConfig {
                     })
                   ],
                   spacing: { before: 0 }, // 距其他元素距离
-                  alignment: AlignmentType.CENTER, // 对齐方式 
+                  alignment: 'center', // 对齐方式 
                 })
               ]
             })

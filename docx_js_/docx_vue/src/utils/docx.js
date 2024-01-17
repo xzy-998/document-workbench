@@ -59,7 +59,7 @@ export class docxConfig {
                       // },
                     })
                   ],
-                  alignment: AlignmentType.CENTER, // 设置对齐方式为居中对齐 LEFT 左对齐(默认值) - RIGHT 右对齐
+                  alignment: 'center', // 设置对齐方式为居中对齐 LEFT 左对齐(默认值) - RIGHT 右对齐
                   spacing: {
                     before: 400, // 上方距离
                   },
@@ -80,7 +80,7 @@ export class docxConfig {
                       text: bottom.title,
                     })
                   ],
-                  alignment: AlignmentType.CENTER, // 设置对齐方式为居中对齐 LEFT 左对齐(默认值) - RIGHT 右对齐
+                  alignment: 'center', // 设置对齐方式为居中对齐 LEFT 左对齐(默认值) - RIGHT 右对齐
                 })
               ]
             })
@@ -100,9 +100,9 @@ export class docxConfig {
             // --------------- 分割线 -----------------
 
             // 主标题
-            this.createText({ text: mainTitle.title, font: { size: 32 }, alignment: AlignmentType.CENTER }),
+            this.createText({ text: mainTitle.title, font: { size: 32 }, alignment: 'center' }),
             // 副标题
-            this.createText({ text: subtitle.title, font: { size: 21 }, spacing: { before: 150, after: 150 }, alignment: AlignmentType.CENTER }),
+            this.createText({ text: subtitle.title, font: { size: 21 }, spacing: { before: 150, after: 150 }, alignment: 'center' }),
             // 创建第一行表格
             this.createTable([1800, 1800, 1800, 1800, 1800], { top: 100, bottom: 100 }, { text: timePeriod }),
             // 创建内容表格
@@ -110,7 +110,7 @@ export class docxConfig {
             // 创建内容表格
             this.createTableFor([1800, 7200], { top: 100, bottom: 100 }, { text: dateTimeWeekend }),
             // 创建内容表格 -- 图片
-            this.createImg({ text: dateImg, spacing: { before: 150 }, alignment: AlignmentType.CENTER })
+            this.createImg({ text: dateImg, spacing: { before: 150 }, alignment: 'center' })
           ],
         },
       ],
@@ -195,7 +195,7 @@ export class docxConfig {
                 // BorderStyle.DOT_DOT_DASH：两点和破折号边框。
               },
 
-              verticalAlign: TableCellVerticalAlign || VerticalAlign.CENTER, // 设置字在单元格对齐方式 垂直居中
+              verticalAlign: TableCellVerticalAlign || 'center', // 设置字在单元格对齐方式 垂直居中
               rowSpan: 3, // 设置跨 2 行 -- 注意：此处用的是跨来描述 -- 代表这个单元格会占据3行 -- 前提是存在3个new TableRow
               columnSpan: 2, // 设置跨 2 列
               children: [
@@ -231,7 +231,7 @@ export class docxConfig {
                     })
                   ],
                   spacing: spacing || { before: 0 }, // 距其他元素距离
-                  alignment, // 对齐方式 左对齐 AlignmentType.LEFFT  居中对齐 AlignmentType.CENTER  右对齐 AlignmentType.RIGHT
+                  alignment, // 对齐方式 左对齐 AlignmentType.LEFFT  居中对齐 'center'  右对齐 AlignmentType.RIGHT
                   indent, // 缩进 例如，设置indent: 720可以实现一个1英寸的左缩进。 -- { left: 720 } (左缩进)  right（右缩进）、firstLine（首行缩进）
                   pageBreakBefore // 如果设置为true，则在该段落之前会强制插入一个新页。 -- 如果当前段落为首项则不会生效
                 })
@@ -256,7 +256,7 @@ export class docxConfig {
                 size: 9000, // 单元格宽度
                 type: WidthType.DXA // 单元格宽度单位
               },
-              verticalAlign: VerticalAlign.CENTER, // 设置字在单元格对齐方式 垂直居中
+              verticalAlign: 'center', // 设置字在单元格对齐方式 垂直居中
               margins: { top: 100, bottom: 100 }, // 设置边距 -- 用来撑开单元格
               children: [
                 new Paragraph({ // 创建段落
@@ -275,7 +275,7 @@ export class docxConfig {
                     })
                   ],
                   spacing: { before: 0 }, // 距其他元素距离
-                  alignment: AlignmentType.CENTER, // 对齐方式 
+                  alignment: 'center', // 对齐方式 
                 })
               ]
             })
@@ -439,7 +439,7 @@ export class docxConfig {
         })
       ],
       spacing: spacing || { before: 0 }, // 距其他元素距离
-      alignment: alignment || AlignmentType.CENTER, // 对齐方式 左对齐 AlignmentType.LEFFT  居中对齐 AlignmentType.CENTER  右对齐 AlignmentType.RIGHT
+      alignment: alignment || 'center', // 对齐方式 左对齐 AlignmentType.LEFFT  居中对齐 'center'  右对齐 AlignmentType.RIGHT
       indent, // 缩进 例如，设置indent: 720可以实现一个1英寸的左缩进。 -- { left: 720 } (左缩进)  right（右缩进）、firstLine（首行缩进）
       pageBreakBefore // 如果设置为true，则在该段落之前会强制插入一个新页。 -- 如果当前段落为首项则不会生效
     });
@@ -455,7 +455,7 @@ export class docxConfig {
             width: 100,
             height: 100,
           },
-          alignment: AlignmentType.CENTER,
+          alignment: 'center',
           // floating: {
           //   zIndex: 5,
           //   // 水平定位
@@ -472,7 +472,7 @@ export class docxConfig {
         }),
       ],
       spacing,
-      alignment: alignment || AlignmentType.CENTER
+      alignment: alignment || 'center'
     });
   }
 
@@ -497,7 +497,7 @@ export class docxConfig {
                 size: columnWidths ? columnWidths[childIndex] : 1000,
                 type: WidthType.DXA
               },
-              verticalAlign: VerticalAlign.CENTER, // 设置字在单元格对齐方式 垂直居中
+              verticalAlign: 'center', // 设置字在单元格对齐方式 垂直居中
               margins: margins || { top: 100, bottom: 100 }, // 设置边距 -- 用来撑开单元格
               children: [
                 this.createText({ text: v })
@@ -532,7 +532,7 @@ export class docxConfig {
                 size: columnWidths ? columnWidths[childIndex] : 1000,
                 type: WidthType.DXA
               },
-              verticalAlign: VerticalAlign.CENTER, // 设置字在单元格对齐方式 垂直居中
+              verticalAlign: 'center', // 设置字在单元格对齐方式 垂直居中
               margins: margins || { top: 100, bottom: 100 }, // 设置边距 -- 用来撑开单元格
               children: v.map(ite => { // 针对\n 换行符，将其每一段输出成一个段落 -- 以实现换行效果
                 return this.createText({ text: ite })
