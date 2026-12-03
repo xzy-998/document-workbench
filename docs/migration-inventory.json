@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "branch": "master",
+  "status": "已归并并通过素材哈希核对",
+  "assets": [
+    {
+      "source": "docx_js_/docx_vue/public/examples/schedule-image.jpg",
+      "sha256": "f5250ef6769aab19954200e315520a20b0bf64fc7d2df7f0edd91b8b711dd883",
+      "destination": "public/examples/report-photo.jpg"
+    },
+    {
+      "source": "docx_js_/docx_vue/public/favicon.ico",
+      "sha256": "db74ab0b78338c1f778f8398c45f4103c99aea0e845a3118a7750b4eeafd3445",
+      "destination": "public/examples/legacy/docx_js_/docx_vue/public/favicon.ico"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/assets/c1e5a69f88ddabb22dee4460ad99d15.png",
+      "sha256": "a2daec3650acbb7a0cedd5adf1553ad1cd74fd0b5d6d3092bc0775473d33b7a1",
+      "destination": "public/examples/legacy/docx_js_/docx_vue/src/assets/c1e5a69f88ddabb22dee4460ad99d15.png"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/assets/icon.jpg",
+      "sha256": "f5250ef6769aab19954200e315520a20b0bf64fc7d2df7f0edd91b8b711dd883",
+      "destination": "public/examples/report-photo.jpg"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/assets/logo.png",
+      "sha256": "03d6d6da2545d3b3402855b8e721b779abaa87d113e69d9329ea6ea6325a83ce",
+      "destination": "public/examples/legacy/docx_js_/docx_vue/src/assets/logo.png"
+    },
+    {
+      "source": "docx_js_/node_server/新建 DOCX 文档.docx",
+      "sha256": "9ab18608e6c88d8d7f355b8a68e8183d01f796c8f27fc50ce93100ff2e82323d",
+      "destination": "public/examples/legacy/docx_js_/node_server/新建 DOCX 文档.docx"
+    },
+    {
+      "source": "docx_js_/node_server/新建 XLSX 工作表.xlsx",
+      "sha256": "a01c69c04dcd2ae907ac9018328064eaa78430902d0e2c091e1c71388014378f",
+      "destination": "public/examples/legacy/docx_js_/node_server/新建 XLSX 工作表.xlsx"
+    },
+    {
+      "source": "docxtemplater/public/favicon.ico",
+      "sha256": "db74ab0b78338c1f778f8398c45f4103c99aea0e845a3118a7750b4eeafd3445",
+      "destination": "public/examples/legacy/docx_js_/docx_vue/public/favicon.ico"
+    },
+    {
+      "source": "docxtemplater/public/file/1640766512(1).png",
+      "sha256": "82abc451fd4cd63fb744a97f5012e9048aa28c691fcb6dcd8e87418c70ba023b",
+      "destination": "public/examples/report-image.png"
+    },
+    {
+      "source": "docxtemplater/public/file/~$模板.docx",
+      "sha256": "d559e5a947df690b2dc68a677f6d78364161b593f2003b409b47968a80e8e1fa",
+      "destination": "public/examples/legacy/docxtemplater/public/file/~$模板.docx"
+    },
+    {
+      "source": "docxtemplater/public/file/微信图片_20220209193410.jpg",
+      "sha256": "f5250ef6769aab19954200e315520a20b0bf64fc7d2df7f0edd91b8b711dd883",
+      "destination": "public/examples/report-photo.jpg"
+    },
+    {
+      "source": "docxtemplater/public/file/模板.docx",
+      "sha256": "99591a740a15fcc078309ffd40b90964b5c776504c5099d7bd50bc37f4cd428a",
+      "destination": "public/examples/report-template.docx"
+    },
+    {
+      "source": "docxtemplater/src/assets/logo.png",
+      "sha256": "03d6d6da2545d3b3402855b8e721b779abaa87d113e69d9329ea6ea6325a83ce",
+      "destination": "public/examples/legacy/docx_js_/docx_vue/src/assets/logo.png"
+    },
+    {
+      "source": "xlsx_js_/public/favicon.ico",
+      "sha256": "db74ab0b78338c1f778f8398c45f4103c99aea0e845a3118a7750b4eeafd3445",
+      "destination": "public/examples/legacy/docx_js_/docx_vue/public/favicon.ico"
+    },
+    {
+      "source": "xlsx_js_/src/assets/logo.png",
+      "sha256": "03d6d6da2545d3b3402855b8e721b779abaa87d113e69d9329ea6ea6325a83ce",
+      "destination": "public/examples/legacy/docx_js_/docx_vue/src/assets/logo.png"
+    }
+  ],
+  "legacyFiles": [
+    {
+      "source": "docx_js_/docx_vue/.gitignore",
+      "sha256": "25841c84026d2deea1051ae64211b41bc92e20b4a4ef5897d779b82865bbd15d"
+    },
+    {
+      "source": "docx_js_/docx_vue/index.html",
+      "sha256": "f078a30275efadb9b7e12af0dd71739ce28bca589bc087f474b252d4e2e2996f"
+    },
+    {
+      "source": "docx_js_/docx_vue/jsconfig.json",
+      "sha256": "863fedea335f2b16ef62a98da45a175ce6807801b342fc408e44e45aa227785b"
+    },
+    {
+      "source": "docx_js_/docx_vue/package-lock.json",
+      "sha256": "80bd86950d8305b6331be59b1615c45d4992a541957dd0bfecee59e41b335f5d"
+    },
+    {
+      "source": "docx_js_/docx_vue/package.json",
+      "sha256": "c45c952cf0c595e2599171f5e34fa12d0fca4d15dd9f9a0d49a2995eeb33ac6a"
+    },
+    {
+      "source": "docx_js_/docx_vue/README.md",
+      "sha256": "77f6a56c9ec0a89fafe0b733b6f2171ebcbc469253a0b058eca6f01ab077005c"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/App.vue",
+      "sha256": "a22a31e5d851e6032b534b48c311655729b1ad3ddb368713278b9fff02b99b52"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/controlPanel/featureControlPanel.vue",
+      "sha256": "2e07ba2350d789e295c9e5bef79b49ff68ee6e1c73a1d334d68c0d95b382c284"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/docxDemoWorkbench/docxDemoWorkbench.vue",
+      "sha256": "6d22c5c569d12f5078b60388d344651d90856fb2ffdd54ae0138f22c1d10a0c8"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/docxDemoWorkbench/workbenchOptions.js",
+      "sha256": "72b2d5da66a30d4f28ad890b8bfda47883a3d10a226a0b364a78a6ed717ab120"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/filePreview/docxFilePreview.vue",
+      "sha256": "2e48394ae041c9277961ae7455b56d8d38421e39e5ea1c7aea854b9faba85ccc"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/generator/docxGenerator.js",
+      "sha256": "75ed096ca1586516865fdf23c3aeebd7b2ac70330fcb0189256a41b4fc528228"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/generator/docxGenerator.vue",
+      "sha256": "62bd3abc9579a78065e4de5218ad55233794f6f7f030d7794a988bbee1dd4cb4"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/scheduleGenerator/scheduleDocument.js",
+      "sha256": "c38e29ec17cf0d74b2b9c5e63e9ff61662839dd3c78a8dd6ce5e4686ce7263e8"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/scheduleGenerator/scheduleGenerator.vue",
+      "sha256": "0ab8ea3781ebbc53f4f7761e9babd8589ae21d8e94f4baf2082d17f26742eb21"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/wordStructure/wordStructure.js",
+      "sha256": "fb9490d341695606363c8d2a60ef4239427369cae53f7c9e521998066585564c"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/docx/wordStructure/wordStructure.vue",
+      "sha256": "6a7caf04b0f2dd93c75782ec9da529c2e240a95a131007a021caf6fd56ad215f"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/fileDownload/resultDownload.vue",
+      "sha256": "934824a662718981d37678a71762a2c5d81720d741fda7dd360c9bf9bc527608"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/fileImport/fileImport.vue",
+      "sha256": "427b332a6fc69f65390c16580ff2c76b1f2efdaecd95f87e72a13c1e2e665504"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/fileTransfer/fileTransfer.js",
+      "sha256": "13d85ed819605c6baf637b25b9a9aff26f56b7f366976864834cd26cfe1ac94a"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/components/fileTransfer/fileTransfer.vue",
+      "sha256": "4cf3556c52b86c0f98ee6fc46e6d1dd57c8868f3259b5ad7fae2168139be081a"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/main.js",
+      "sha256": "4431cc565400c77c873a2ac5597e3204455b690e1d9f06d0ef81ef0ba8487e01"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/shared/downloadFile.js",
+      "sha256": "f1a0f35660db88136c0723f1c1088873b6622e170cee90ddb3744f17ef7c509a"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/styles.css",
+      "sha256": "dee9cb3d4dc0035e9eb83ff67cc38734075a0b85a7e1d4d8b16233a755d2ce2e"
+    },
+    {
+      "source": "docx_js_/docx_vue/src/views/docxDemo/docxDemo.vue",
+      "sha256": "154da91d6466da0679d6729e784c22ca9a0b4ae02dc07a51ca7560ba296dacb2"
+    },
+    {
+      "source": "docx_js_/docx_vue/vite.config.js",
+      "sha256": "f7d84a26e7cca308eb97afe663b8309cf7928f8cf3cebb36eec1212477e969d3"
+    },
+    {
+      "source": "docx_js_/node_server/.gitignore",
+      "sha256": "25841c84026d2deea1051ae64211b41bc92e20b4a4ef5897d779b82865bbd15d"
+    },
+    {
+      "source": "docx_js_/node_server/app.js",
+      "sha256": "55c7a9da31cec9c1c57b752d4bf42fd52ac66d19f493b39dffa0dd2c983850c9"
+    },
+    {
+      "source": "docx_js_/node_server/package-lock.json",
+      "sha256": "564250991367119978bbfd9291de4958f139bfd5781ac2c9f88b35262c5ce8d5"
+    },
+    {
+      "source": "docx_js_/node_server/package.json",
+      "sha256": "36f8daf10bab7e5aee2e5874d4b74b9121c4632a796e020f4481a079ec913cd7"
+    },
+    {
+      "source": "docx_js_/node_server/README.md",
+      "sha256": "fd85e1d38241f6191646d6a5073ee0c417ccb0737b9a7fac1e4f7b570a9ff03a"
+    },
+    {
+      "source": "docxtemplater/.browserslistrc",
+      "sha256": "0ba93f0048fe4191fb5f317b194f8249a98cfe180e34ab03e408177e298dbcf8"
+    },
+    {
+      "source": "docxtemplater/.gitignore",
+      "sha256": "25841c84026d2deea1051ae64211b41bc92e20b4a4ef5897d779b82865bbd15d"
+    },
+    {
+      "source": "docxtemplater/index.html",
+      "sha256": "512ddf01f01cd2af53d46971896e216b7486fd4966b2142fd8f2f35a561a1d27"
+    },
+    {
+      "source": "docxtemplater/package-lock.json",
+      "sha256": "4b60337bc9d84ba844d877e314a981f86d5714104863f6a5e2a39179ea84a6a5"
+    },
+    {
+      "source": "docxtemplater/package.json",
+      "sha256": "48de4a2ae51c96115858c671952a0cb38d96c354c55aa4cff89d45296e5cb843"
+    },
+    {
+      "source": "docxtemplater/README.md",
+      "sha256": "9e3c6431d1d4afe6713a2374b3fbf398381489b79fee036cf51f1b8e25d45a76"
+    },
+    {
+      "source": "docxtemplater/src/App.vue",
+      "sha256": "0075cc972bccdb04896cc3669c68302d30884a720711260ace123765408f2cce"
+    },
+    {
+      "source": "docxtemplater/src/components/controlPanel/featureControlPanel.vue",
+      "sha256": "2e07ba2350d789e295c9e5bef79b49ff68ee6e1c73a1d334d68c0d95b382c284"
+    },
+    {
+      "source": "docxtemplater/src/components/docx/filePreview/docxFilePreview.vue",
+      "sha256": "2e48394ae041c9277961ae7455b56d8d38421e39e5ea1c7aea854b9faba85ccc"
+    },
+    {
+      "source": "docxtemplater/src/components/docx/reportTemplate/reportTemplate.js",
+      "sha256": "0b426a39f8829fed0cd39e8c810527f094ffa879cc763d08c742c52a7c611231"
+    },
+    {
+      "source": "docxtemplater/src/components/docx/reportTemplate/reportTemplate.vue",
+      "sha256": "da3f8c34d4c1f3e228c15d0bdb988e9a1fbd564f1beaa544728d6202554c1a80"
+    },
+    {
+      "source": "docxtemplater/src/components/docx/templateDemoWorkbench/templateDemoWorkbench.vue",
+      "sha256": "cf65e91edb3a75fd2c2c78a22e95240da36faf7f0d71a3a9d44f558b0649fe52"
+    },
+    {
+      "source": "docxtemplater/src/components/docx/templateDemoWorkbench/workbenchOptions.js",
+      "sha256": "24baa445206629fb31d1448cb7f34ae0dea507cb12b4ed92814554b4517953af"
+    },
+    {
+      "source": "docxtemplater/src/components/docx/templateFill/templateFill.vue",
+      "sha256": "39ad3016ed73a65517e94c53b920bd43e5aac1509ea3b30ed0db0679869bbb2f"
+    },
+    {
+      "source": "docxtemplater/src/components/docx/templateImages/templateImages.vue",
+      "sha256": "1fcd468998c929fb1753214acd752f98f68b305a5377a10b70425019fc4b86d9"
+    },
+    {
+      "source": "docxtemplater/src/components/fileDownload/resultDownload.vue",
+      "sha256": "934824a662718981d37678a71762a2c5d81720d741fda7dd360c9bf9bc527608"
+    },
+    {
+      "source": "docxtemplater/src/components/fileImport/fileImport.vue",
+      "sha256": "427b332a6fc69f65390c16580ff2c76b1f2efdaecd95f87e72a13c1e2e665504"
+    },
+    {
+      "source": "docxtemplater/src/components/fileTransfer/fileTransfer.js",
+      "sha256": "13d85ed819605c6baf637b25b9a9aff26f56b7f366976864834cd26cfe1ac94a"
+    },
+    {
+      "source": "docxtemplater/src/components/fileTransfer/fileTransfer.vue",
+      "sha256": "4cf3556c52b86c0f98ee6fc46e6d1dd57c8868f3259b5ad7fae2168139be081a"
+    },
+    {
+      "source": "docxtemplater/src/main.js",
+      "sha256": "4431cc565400c77c873a2ac5597e3204455b690e1d9f06d0ef81ef0ba8487e01"
+    },
+    {
+      "source": "docxtemplater/src/shared/downloadFile.js",
+      "sha256": "f1a0f35660db88136c0723f1c1088873b6622e170cee90ddb3744f17ef7c509a"
+    },
+    {
+      "source": "docxtemplater/src/styles.css",
+      "sha256": "dee9cb3d4dc0035e9eb83ff67cc38734075a0b85a7e1d4d8b16233a755d2ce2e"
+    },
+    {
+      "source": "docxtemplater/src/views/templateDemo/templateDemo.vue",
+      "sha256": "fc3d49b6e686b5dff948dbdbcca4f820b426cdc89256126575ae13266a6adca2"
+    },
+    {
+      "source": "docxtemplater/vite.config.js",
+      "sha256": "43107f1eacc7c89c7c1f37e149fe64e1a703a10dab67dc7812cc8a542004d866"
+    },
+    {
+      "source": "xlsx_js_/.browserslistrc",
+      "sha256": "0ba93f0048fe4191fb5f317b194f8249a98cfe180e34ab03e408177e298dbcf8"
+    },
+    {
+      "source": "xlsx_js_/.gitignore",
+      "sha256": "25841c84026d2deea1051ae64211b41bc92e20b4a4ef5897d779b82865bbd15d"
+    },
+    {
+      "source": "xlsx_js_/index.html",
+      "sha256": "702cdbf60e599938c8740f400fc3020d50164d534bb53e653d0726d21cb3bd82"
+    },
+    {
+      "source": "xlsx_js_/jsconfig.json",
+      "sha256": "863fedea335f2b16ef62a98da45a175ce6807801b342fc408e44e45aa227785b"
+    },
+    {
+      "source": "xlsx_js_/package-lock.json",
+      "sha256": "74acf1d264e2e7b1729c22fe916f074e7ae9058d5861f616da73f51e2913d950"
+    },
+    {
+      "source": "xlsx_js_/package.json",
+      "sha256": "f9fee24a1e24d2015f36b82d8ae32dd6d044fd3664105a7350245e8922c55d9f"
+    },
+    {
+      "source": "xlsx_js_/README.md",
+      "sha256": "ec5a7601fab8b4ff5a3589d204fbe01fe41684a62d9109dc858884c4dfe4a2f7"
+    },
+    {
+      "source": "xlsx_js_/src/App.vue",
+      "sha256": "7bf09fae0af254304296fec3b4df9ab70d284564336253fc4da5475c09e23674"
+    },
+    {
+      "source": "xlsx_js_/src/components/controlPanel/featureControlPanel.vue",
+      "sha256": "2e07ba2350d789e295c9e5bef79b49ff68ee6e1c73a1d334d68c0d95b382c284"
+    },
+    {
+      "source": "xlsx_js_/src/components/fileDownload/resultDownload.vue",
+      "sha256": "934824a662718981d37678a71762a2c5d81720d741fda7dd360c9bf9bc527608"
+    },
+    {
+      "source": "xlsx_js_/src/components/fileImport/fileImport.vue",
+      "sha256": "427b332a6fc69f65390c16580ff2c76b1f2efdaecd95f87e72a13c1e2e665504"
+    },
+    {
+      "source": "xlsx_js_/src/components/fileTransfer/fileTransfer.js",
+      "sha256": "13d85ed819605c6baf637b25b9a9aff26f56b7f366976864834cd26cfe1ac94a"
+    },
+    {
+      "source": "xlsx_js_/src/components/fileTransfer/fileTransfer.vue",
+      "sha256": "4cf3556c52b86c0f98ee6fc46e6d1dd57c8868f3259b5ad7fae2168139be081a"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/cellFormat/cellStyles.js",
+      "sha256": "4e5a5319045d60eb4d1632049bf8e57739c979f8cb1964ef03ee67e1f4e5d363"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/htmlTableExport/htmlTableExport.vue",
+      "sha256": "500976be14551e4ba2035e4e64c1635609b7d28b9a0be3d29a98ec9a83e14214"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/htmlTableExport/htmlWorkbook.js",
+      "sha256": "62c87e1f8446c0e8653115c581f44413c23815c2eeaf92bbead53d3e090cea31"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/preview/xlsxPreview.vue",
+      "sha256": "161beb8dcfedaf3ffa313022a0d60ccf46a7fabeeb4a3e142d41c7c9ff45a883"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/sheetModel.js",
+      "sha256": "395659acc0358a3e9cd8c4e486b696538b56dabd76dd63acb88d4cabb8625984"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/styledTableExport/styledTableExport.vue",
+      "sha256": "25e7960850729b18c081ea0b589ca71055f23c19429d15f0d46318d92ed81a8e"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/styledTableExport/styledWorkbook.js",
+      "sha256": "cc6c161015fa231a096fcd140a0e0157f6163c7c65fcbc35bc71517ca1dcaeec"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/tableData/tableData.vue",
+      "sha256": "685406b7232ba2e387ebb6b3c4f3f3c2f4bacbf46b5875c2ae6d5bd44aa585ba"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/tableData/tableRows.js",
+      "sha256": "d2de6bf76588f3f60468c2c856139b19a39c42b6188749d9cabd559a4e195b33"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/xlsxDemoWorkbench/workbenchOptions.js",
+      "sha256": "36fdcc660d12e31b6c71bc92b104782d59f04d5f35cfe2bd352a250d821c414f"
+    },
+    {
+      "source": "xlsx_js_/src/components/xlsx/xlsxDemoWorkbench/xlsxDemoWorkbench.vue",
+      "sha256": "550e3ec056ae901b20c4b9de5704192299dc4f02050ce8c95c7e7e23374e2545"
+    },
+    {
+      "source": "xlsx_js_/src/main.js",
+      "sha256": "4431cc565400c77c873a2ac5597e3204455b690e1d9f06d0ef81ef0ba8487e01"
+    },
+    {
+      "source": "xlsx_js_/src/shared/downloadFile.js",
+      "sha256": "f1a0f35660db88136c0723f1c1088873b6622e170cee90ddb3744f17ef7c509a"
+    },
+    {
+      "source": "xlsx_js_/src/styles.css",
+      "sha256": "dee9cb3d4dc0035e9eb83ff67cc38734075a0b85a7e1d4d8b16233a755d2ce2e"
+    },
+    {
+      "source": "xlsx_js_/src/views/xlsxDemo/xlsxDemo.vue",
+      "sha256": "26d2f086d283f268ca1f440411c241ff52f6647b9a2a61c639a53958c27608a3"
+    },
+    {
+      "source": "xlsx_js_/vite.config.js",
+      "sha256": "0e786ef103aaa70b908cb66268daeb74acbee5c27f9c31e4d00a225ad4f5f07a"
+    }
+  ],
+  "sourceSnapshot": "C:\\Users\\xuzhiyong\\AppData\\Local\\Codex\\workspace-backups\\document-workbench-1792665946756\\workspace-before-migration.zip",
+  "snapshotVerifiedFiles": 99,
+  "legacyBackupDirectory": "D:\\实验项目\\文档工作台迁移备份-20261022"
+}

@@ -1,144 +1,87 @@
-# 1 docx_js_ 文件代码文件使用说明 -- node 服务看自己需要，已添加 docx.js 生成的文件支持前端自己导出。
+# 文档工作台
 
-![效果图](./%E6%95%88%E6%9E%9C%E5%9B%BE.png)
+一个 Vue 3 + Vite 工程，统一 DOCX、XLSX、PDF 的生成、导入、填写、区域标记、预览和导出。原排班表、报告模板、表格导出及文件服务已接入根工程。
 
-## 1 node_server -- 导出DOCX文件后端服务
+## 运行
 
-### 1.1 需安装NPM包 -- 需要手动下包
+使用根目录现有 npm 锁文件，Node.js 20.19+ 或 22.12+。
 
-```
-npm i express  -- 基于Node.js的Web应用开发框架
-npm i multer   -- 用于处理Node.js中文件上传的中间件
-npm i streamifier -- 用于处理数据流的工具库，它可以将任何数据转换为Node.js的可读流
-npm i fs -- 读取、写入、修改和删除文件
+```powershell
+npm ci
+npm run dev
 ```
 
-### 1.2 启动命令
+按终端输出访问开发地址。需要上传回传及文件流示例时，在另一个终端从同一目录运行：
 
-```
-node .\app.js
-```
-
-##2 docx_vue -- 导出DOCX文件前端服务
-
-### 2.1 下载所需包
-
-```
-npm i
+```powershell
+npm run server
 ```
 
-### 2.2 启动命令
+文件服务默认端口 3001，开发服务通过 `/document-api` 转发。上传只在内存中回传，不落盘，单文件上限 20 MB。普通文档操作在浏览器本地执行。
 
-```
-npm run serve
-```
+## 控制面板
 
-### 2.3 主要文件描述
+所有业务能力及生成内容子项统一在左侧控制面板设置，支持搜索、分组切换、配置导入导出、恢复默认和刷新恢复。功能清单和默认值唯一来源为 `src/components/controlPanel/featureSettings.js`。
 
-```
-vue.config.js      打包配置文件 -- 包含接口代理 -- 如需要在此处修改
-@/api/docx.js      定义接口配置文件
-@/utils/docx.js    生成docx.js配置文件
-@/utils/index.js   公共方法文件
-@/utils/request.js 请求配置接口
-@/views/docx.vue   导出docx文件
-// --- 省略不相关文件描述 ---
-```
+- 父级关闭时，子项暂时不可用，原来的子设置继续保留；再次开启后恢复。
+- 关闭编辑、格式、服务或导出能力会约束实际操作；受控组件里的内容开关只显示中央配置。
+- 已访问工作区和生成器保留文件及输入；浏览器刷新后需重新导入文件。配置文件和 localStorage 只保存开关与界面状态。
+- DOCX 转 PDF、批量 ZIP、条形码、水印默认关闭，按需启用。恢复默认不会清空已载入文档。
 
-# 2 docxtemplater 文件代码文件使用说明 -- 无需启动node服务，前端自行导出下载
+## 文档能力
 
-## 1 导出 word 模板 需额外安装的 NPM 包
+| 文件 | 能力 |
+| --- | --- |
+| DOCX | 合同、排班与模板填充；原文保护、红字和空白识别；区域禁用；撤销重做、中文输入、安全富文本粘贴；字符、段落、列表和缩进格式；原文件、标记文件、填写结果及 PDF 输出；合同模板库（字段表格解析、版本与派生、红字清理）；合同签署区域标记（角色、类型、字段值与配置导入导出） |
+| XLSX | 多工作表、合并、字体边框和数字格式；原文保护与禁用范围；撤销重做、地址定位、TSV 范围复制粘贴；增删行、完整分页预览；HTML 表格和样式表格导出；采招计划录入（导入模板下载、明细导入、审批导出与 OLE 内嵌附件往返） |
+| PDF | 真实 AcroForm 文字、复选框、下拉框；原生只读保护；页码定位、缩放、缩略图；填写重置、区域配置、中文填写导出；可选 Code 128 B 和中文水印 |
+| 文件服务 | 连接检查、中文文件名下载、当前填写结果上传与回传、单独文件上传、字节一致校验、取消请求与明确错误提示 |
 
-```
-// 安装 docxtemplater --- 需 node 版本 >= 14
+区域支持 JSON 导入导出。DOCX 使用 `word/contract-regions.json`，XLSX 使用自定义属性 `documentWorkbenchRegions`，PDF 使用 Keywords 标记；关闭入口不删除文档中的已有权限配置。
 
-npm install docxtemplater pizzip --save
+合同模板库读取模板内首行为“字段、默认值、区域类型”的表格，同名模板导入形成版本历史，可派生新模板并随时切换；没有模板时可生成带字段表格与红字说明的示例模板。区域类型为“核心条款”的字段只读。生成合同时可选清理红字说明（默认关闭），区域字段值随 `word/contract-regions.json` 一并写入。签署区域标记组件支持拖框与选择文字两种标记方式，绑定角色、签署类型与印章类别（公章、合同章、法人章、授权代表章、供用气合同章），签署配置可 JSON 导入导出。
 
-// 安装 jszip-utils
+采招计划录入由列定义单一数据源生成导入模板：业务大类/中类为随上级联动的 INDIRECT 级联下拉，失配内容以条件格式自动标红，分类目录参考表同名名称列按节点合并单元格。导入解析按列类型校验回填；审批导出与模板同格式，附件以内嵌 OLE 对象写入单元格，导出文件可直接二次导入。明细支持行内编辑与关键词过滤；内嵌附件解析与写入可整体关闭，关闭后附件仅按文件名文本记录。
 
-npm install jszip-utils --save
+PDF 工作区支持填写值 JSON 导入导出，跨会话复用同一表单的填写结果，导入时校验字段存在于当前文档。
 
-// 安装 jszip
+DOCX 转 PDF 弹窗按首次点击加载，使用当前填写结果快照，支持串行进度、取消、完成项下载与 ZIP、128 MB 完成结果缓存预算。取消和失败会保留已完成文件，正文变化后开始新的结果缓存。
 
-npm install jszip --save
+## 测试
 
-// 安装 FileSaver
-
-npm install file-saver --save
-
-// 安装 angular-expressions
-
-npm install angular-expressions --save
-
-// 安装 image-size
-
-npm install image-size --save
-
-// 图片模块，没有图片需求可以不装
-
-npm install docxtemplater-image-module-free
+```powershell
+npm run check
+npm test
+$env:WORKBENCH_BROWSER_CHANNEL = 'chrome'
+npm run test:browser
 ```
 
-## 2 替换字符示例 (不要用驼峰命名,字符替换会不生效)
+`check` 校验 Vue 脚本、模板、样式和前后端 JS 语法，禁止 gap，不进行生产打包。`test` 运行 Node 回归；浏览器测试在隔离的本机 Chrome 中自动启动临时前后端服务，回读真实下载文件。未设置浏览器通道时使用 Playwright 已安装的 Chromium。
 
-### 2.1 单字符模板字符替换
+可使用 `npm run test:all` 顺序执行上述检查。测试详情与实际边界见 [验收记录](docs/acceptance-2026-10-22.md)，组件接口见 [组件使用说明](docs/component-usage.md)。
 
-```
-name: "", // 示例
+## 工程与素材
 
-{name}
-```
-
-### 2.2文本框
-
-```
-textarea:"", // 示例
-
-{#textarea}
-
-{.}
-
-{/textarea}
+```text
+src/App.vue                       工作区与配置保存
+src/components/controlPanel/      唯一功能清单及面板
+src/components/docx/              Word 生成、权限、正文、PDF 弹窗、合同模板库与签署区域
+src/components/xlsx/              工作簿编辑、分页、导出与采招计划录入
+src/components/pdf/               PDF 表单与转换、批量、附加标记工具
+src/components/fileTransfer/      文件服务交互
+src/shared/                       历史、文件与区域校验、下载工具
+server/fileService.js             唯一文件服务
+public/examples/                  原模板、图片、工作簿及 PDF 示例
+scripts/ tests/                   检查与自动化回归
 ```
 
-### 2.3 数组-对象
+15 条旧素材记录已按 SHA-256 核对并映射到 9 份实体文件；相同内容复用一份，包含原 Word 临时锁文件。完整映射见 `docs/migration-inventory.json`。旧工程完整目录保存在项目外 `D:\实验项目\文档工作台迁移备份-20261022`，迁移前非依赖快照另存于清单的 `sourceSnapshot`，原有未提交代码可恢复。用户原截图和其他素材保留。
 
-```
-[{ name: "测试", thing: "上班" },] // 示例
+## 使用边界
 
-{#thinglist}
+- DOCX 由 docx-preview 排版。目录、页码域、特殊字体和复杂浮动对象以 Word 实际打开结果为准。PDF 转换按浏览器版式栅格化，文字不能作为 PDF 文本搜索；超出一页高度且不可拆分的行会明确报错。
+- XLSX 输入按文字保存，保留前导零；公式保持只读，并交由 Excel 打开后重算。浏览器没有公式引擎；含公式工作簿不允许删除行，含保护内容或合并的行也不能删除。分页按合并边界调整，关闭预览分页时只显示首屏。
+- PDF 固定正文保持只读，仅开放非旋转页面的支持类型表单字段。修改字段以图片固化以保留中文，重新导入后这些字段不能再次作为表单编辑，未修改字段仍保留。条形码仅接受可打印 ASCII 内容。
+- 区域权限是工作台的编辑规则，不是 Office/PDF 加密。浏览器字体、复杂文档兼容性及外部软件行为需要实际业务样本确认。
 
-{name}-{thing}
-
-{/thinglist}
-```
-
-### 2.4 图片
-
-```
-imglist: [
-{imgUrl: "file/微信图片_20220209193410.jpg",},
-{imgUrl: "file/1640766512(1).png",},
-],
-
-{#imglist}
-
-{%imgUrl}
-
-{/imglist}
-```
-
-## 3 注意
-
-图片宽高被特殊处理过（为了适应A4纸大小），如不希望处理 ，只需把 `home.vue` 里的`92`行处理文本，`getBase64Sync`转换base64格式方法，`exportWord` 导出方法提取处理即可，注意图片宽高接收的是一个二维数组，如果想改，移步`@/utils/exportFile.js`文件`108-118`行，注意`114`行代码（主要改这个）即可。
-
-
-
-# 3 xlsx_js_ 文件
-
-Vue根据页面数据生成xlsx表格
-
-
-
-
-
+本次未执行生产打包，也未提交或推送。
